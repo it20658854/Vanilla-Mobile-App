@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "590523119575",
+    "firebase_url": "https://quantity-quality-default-rtdb.firebaseio.com",
+    "project_id": "quantity-quality",
+    "storage_bucket": "quantity-quality.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:590523119575:android:ca06fc1728289fe830fd92",
+        "android_client_info": {
+          "package_name": "com.vanilla"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDS3MGiswP38ZgmUN9DpWnK_2QatiU4Upo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
